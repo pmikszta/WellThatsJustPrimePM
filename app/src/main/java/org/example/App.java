@@ -6,7 +6,7 @@ import java.util.ArrayList;
 public class App {
     public static void main(String[] args) {
 
-      
+      //repeated tests each one formats things with system out and then calls factorizer 
         int testnum = 279; 
         int[] primeFactors = Factorizer.getPrime(testnum);
 
